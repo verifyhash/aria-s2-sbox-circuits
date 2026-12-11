@@ -1,0 +1,22 @@
+{
+  "title": "ARIA S2 S-Box Boolean Circuits: 107 Gates at AND-Depth 4 and 32-AND Realization",
+  "upload_type": "software",
+  "description": "<p>Eight exhaustively verified (256/256) straight-line Boolean circuits strictly over {AND, XOR, XNOR} (0 NOT gates, 0 dead gates) implementing the RFC 5794 / KS X 1213 ARIA S-box Type 2 (S2). No claim of proven lower-bound optimality is made; descriptions refer to trade-offs within this release:</p><ul><li><strong>107 gates (33 AND, 67 XOR, 7 XNOR, depth 22, AD=4)</strong> &mdash; smallest AND-depth-4 gate count in this release via Frobenius-folded inversion x^247 = (x^-1)^8.</li><li><strong>107 gates (32 AND, 67 XOR, 8 XNOR, depth 29, AD=7)</strong> &mdash; lowest AND count in this release (32 AND gates via Boyar-Peralta-style 5-AND GF(2^4) inversion tower).</li><li><strong>AND-depth 4 depth-size frontier in this release (33 ANDs):</strong> 108g@d20, 109g@d19, 110g@d18, 111g@d17, 114g@d16, and 120g@d15.</li></ul><p>Includes JSON and SLP files, a zero-dependency Python 3 verifier against RFC 5794 S2 with algebraic equivalence and must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ARIA",
+    "ARIA S2",
+    "S-box",
+    "Boolean circuit",
+    "straight-line program",
+    "multiplicative complexity",
+    "AND-depth",
+    "RFC 5794"
+  ],
+  "version": "1.0.0"
+}

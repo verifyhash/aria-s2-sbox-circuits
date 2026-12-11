@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "ARIA S2 S-Box Boolean Circuits: 107 Gates at AND-Depth 4 & 32-AND Realization"
+message: "If you use these verified ARIA S2 circuits, please cite this release."
+type: software
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/aria-s2-sbox-circuits"
+url: "https://verifyhash.com"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - ARIA
+  - S-box
+  - Boolean circuit
+  - straight-line program
+  - multiplicative complexity
+  - AND-depth
+  - RFC 5794
